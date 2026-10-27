@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Facial Recognition
 
 A real-time facial recognition project in Python. It detects faces from a webcam, lets you enroll new people on the fly, stores them in a local SQLite database, and optionally trains an SVM classifier on top of the stored face embeddings.
