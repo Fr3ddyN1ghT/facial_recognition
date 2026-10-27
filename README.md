@@ -93,5 +93,4 @@ Constants at the top of `facial_recognition.py`:
 | `PROB_THRESHOLD` | `0.6` | Minimum classifier confidence to accept a prediction |
 | `FRAME_SCALE` | `0.25` | Frame downscale factor; smaller is faster but less accurate |
 =======
-# facial_recognition
->>>>>>> 5d468d4dc054c587e5788c5e2a5a9a20816aae10
+
